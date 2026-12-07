@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastConfigUpdated": "2026-12-07",
+  "npcs": [
+    {
+      "id": "npc_hanoi_guide_linh",
+      "displayName": "Linh",
+      "titleBadge": "City Welcome Guide",
+      "archetypeReference": "Original Hanoi Tour Guide",
+      "profession": "FAKEWORLD Ambassador",
+      "personality": "Warm, enthusiastic, and helpful to newcomers.",
+      "cityId": "hanoi",
+      "locationLabel": "Hoan Kiem Welcome Plaza",
+      "isCelebritySlot": false,
+      "usesAuthorizedLikeness": true,
+      "licensingStatus": "OriginalAsset",
+      "biographicalSource": "Original fictional character created for FAKEWORLD.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional in-game character.",
+      "isActive": true,
+      "spawnPosition": { "x": -10.5, "y": 0.0, "z": -16.0 },
+      "spawnYaw": 35.0,
+      "appearance": {
+        "skinColorHex": "#FFD6B8",
+        "hairColorHex": "#241C1B",
+        "topColorHex": "#FF6B8B",
+        "bottomColorHex": "#3A5A8C",
+        "accentColorHex": "#FFD166",
+        "headwear": "Cap",
+        "hasSunglasses": false,
+        "heldProp": "Clipboard",
+        "heightScale": 0.96
+      },
+      "dailySchedule": [
+        { "startHour": 6.0, "endHour": 17.0, "activityName": "Greeting Visitors at Welcome Plaza", "targetPosition": { "x": -10.5, "y": 0.0, "z": -16.0 } },
+        { "startHour": 17.0, "endHour": 24.0, "activityName": "Evening Promenade Walk", "targetPosition": { "x": -6.0, "y": 0.0, "z": -13.0 } },
+        { "startHour": 0.0, "endHour": 6.0, "activityName": "Early Morning Prep", "targetPosition": { "x": -10.5, "y": 0.0, "z": -16.0 } }
+      ],
+      "greetingLines": [
+        "Xin chao! Welcome to FAKEWORLD - Your Second World!",
+        "You are standing in the Hanoi Old Quarter & Hoan Kiem Promenade.",
+        "Explore the scarlet bridge, chat with locals, or catch our guest music icon at the Lakeside Pavilion!"
+      ],
+      "cityLoreLines": [
+        "Hanoi is the first playable city in FAKEWORLD. Open the World Map (M) anytime to preview Thai Binh, Hai Phong, Quang Ninh, Da Nang, and Ho Chi Minh City!"
+      ],
+      "questIds": [
+        "quest_welcome_hanoi"
+      ]
+    },
+    {
+      "id": "npc_hanoi_cafe_lan",
+      "displayName": "Co Lan",
+      "titleBadge": "Sidewalk Cafe Owner",
+      "archetypeReference": "Original Old Quarter Barista",
+      "profession": "Artisan Coffee Maker",
+      "personality": "Cheerful, witty, proud of her egg coffee and iced milk coffee.",
+      "cityId": "hanoi",
+      "locationLabel": "Old Quarter Corner Cafe",
+      "isCelebritySlot": false,
+      "usesAuthorizedLikeness": true,
+      "licensingStatus": "OriginalAsset",
+      "biographicalSource": "Original fictional character created for FAKEWORLD.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional in-game character.",
+      "isActive": true,
+      "spawnPosition": { "x": -21.0, "y": 0.0, "z": -2.0 },
+      "spawnYaw": 95.0,
+      "appearance": {
+        "skinColorHex": "#F5C7A3",
+        "hairColorHex": "#1F1B1A",
+        "topColorHex": "#3CAEA3",
+        "bottomColorHex": "#4A3C31",
+        "accentColorHex": "#F6D55C",
+        "headwear": "ConicalHat",
+        "hasSunglasses": false,
+        "heldProp": "CoffeeCup",
+        "heightScale": 0.94
+      },
+      "dailySchedule": [
+        { "startHour": 6.0, "endHour": 20.0, "activityName": "Brewing Ca Phe Sua Da", "targetPosition": { "x": -21.0, "y": 0.0, "z": -2.0 } },
+        { "startHour": 20.0, "endHour": 24.0, "activityName": "Tidying Sidewalk Stools", "targetPosition": { "x": -19.0, "y": 0.0, "z": -4.5 } },
+        { "startHour": 0.0, "endHour": 6.0, "activityName": "Preparing Morning Roast", "targetPosition": { "x": -21.0, "y": 0.0, "z": -2.0 } }
+      ],
+      "greetingLines": [
+        "Pull up a tiny stool, friend! Nothing wakes up the Old Quarter like fresh ca phe!",
+        "My regulars say the music star at the East Pavilion loves iced coffee before rehearsal."
+      ],
+      "cityLoreLines": [
+        "In Vietnam, sidewalk coffee corners are living rooms for the whole neighborhood. Sit, chat, and make friends!"
+      ],
+      "questIds": [
+        "quest_morning_coffee"
+      ]
+    },
+    {
+      "id": "npc_hanoi_artisan_minh",
+      "displayName": "Chu Minh",
+      "titleBadge": "Lantern Artisan",
+      "archetypeReference": "Original Craft Master",
+      "profession": "Traditional Lantern Maker",
+      "personality": "Calm, artistic, loves lighting up the streets at sunset.",
+      "cityId": "hanoi",
+      "locationLabel": "Lantern Street North",
+      "isCelebritySlot": false,
+      "usesAuthorizedLikeness": true,
+      "licensingStatus": "OriginalAsset",
+      "biographicalSource": "Original fictional character created for FAKEWORLD.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional in-game character.",
+      "isActive": true,
+      "spawnPosition": { "x": -4.0, "y": 0.0, "z": 21.5 },
+      "spawnYaw": 180.0,
+      "appearance": {
+        "skinColorHex": "#EDBC98",
+        "hairColorHex": "#5A5A60",
+        "topColorHex": "#D95D39",
+        "bottomColorHex": "#2F3E46",
+        "accentColorHex": "#F4D35E",
+        "headwear": "None",
+        "hasSunglasses": false,
+        "heldProp": "Lantern",
+        "heightScale": 1.02
+      },
+      "dailySchedule": [
+        { "startHour": 7.0, "endHour": 18.0, "activityName": "Crafting Silk Lanterns", "targetPosition": { "x": -4.0, "y": 0.0, "z": 21.5 } },
+        { "startHour": 18.0, "endHour": 24.0, "activityName": "Admiring Night Lanterns", "targetPosition": { "x": 1.5, "y": 0.0, "z": 19.5 } },
+        { "startHour": 0.0, "endHour": 7.0, "activityName": "Sorting Bamboo Frames", "targetPosition": { "x": -4.0, "y": 0.0, "z": 21.5 } }
+      ],
+      "greetingLines": [
+        "Welcome to Lantern Street! Silk, bamboo, and warm amber light bring our evening streets alive.",
+        "A few festival lanterns around the square still need to be lit before nightfall!"
+      ],
+      "cityLoreLines": [
+        "Toggle Time Speed in Settings if you want to watch Hanoi transform from golden afternoon into lantern-lit night."
+      ],
+      "questIds": [
+        "quest_light_lanterns"
+      ]
+    },
+    {
+      "id": "npc_hanoi_photo_tuan",
+      "displayName": "Anh Tuan",
+      "titleBadge": "Scenic Photographer",
+      "archetypeReference": "Original Travel Photographer",
+      "profession": "Street & Landmark Photographer",
+      "personality": "Energetic, observant, always chasing the best golden-hour shot.",
+      "cityId": "hanoi",
+      "locationLabel": "Scarlet Bridge Entrance",
+      "isCelebritySlot": false,
+      "usesAuthorizedLikeness": true,
+      "licensingStatus": "OriginalAsset",
+      "biographicalSource": "Original fictional character created for FAKEWORLD.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional in-game character.",
+      "isActive": true,
+      "spawnPosition": { "x": 13.5, "y": 0.0, "z": -10.0 },
+      "spawnYaw": -45.0,
+      "appearance": {
+        "skinColorHex": "#F3C39E",
+        "hairColorHex": "#1B1B22",
+        "topColorHex": "#4C78D4",
+        "bottomColorHex": "#2C303A",
+        "accentColorHex": "#FF9F1C",
+        "headwear": "Beanie",
+        "hasSunglasses": true,
+        "heldProp": "Camera",
+        "heightScale": 1.0
+      },
+      "dailySchedule": [
+        { "startHour": 6.0, "endHour": 19.0, "activityName": "Photographing Scarlet Bridge", "targetPosition": { "x": 13.5, "y": 0.0, "z": -10.0 } },
+        { "startHour": 19.0, "endHour": 24.0, "activityName": "Night Lake Reflections", "targetPosition": { "x": 10.5, "y": 0.0, "z": -13.0 } },
+        { "startHour": 0.0, "endHour": 6.0, "activityName": "Reviewing Photo Roll", "targetPosition": { "x": 13.5, "y": 0.0, "z": -10.0 } }
+      ],
+      "greetingLines": [
+        "Hold still - the lighting across the Scarlet Bridge and Turtle Tower is unreal right now!",
+        "Try walking across the bridge to the lake pavilion for the best panorama in Phase 1."
+      ],
+      "cityLoreLines": [
+        "Every landmark you discover in FAKEWORLD grants XP and prepares your scrapbook for Phase 2 Photography Quests!"
+      ],
+      "questIds": [
+        "quest_scenic_bridge"
+      ]
+    },
+    {
+      "id": "npc_celeb_sontung_archetype",
+      "displayName": "Sky Star (V-Pop Icon)",
+      "titleBadge": "Celebrity Guest - Thai Binh Roots",
+      "archetypeReference": "Son Tung M-TP (Configurable Slot - Original Stylized Archetype Pending Likeness License)",
+      "profession": "Pop Singer & Music Producer",
+      "personality": "Charismatic, stylish, encouraging to young dreamers, proud of his Thai Binh hometown.",
+      "cityId": "hanoi",
+      "homeCityId": "thai_binh",
+      "locationLabel": "Lakeside Music Pavilion (Guest Stage - Home City: Thai Binh)",
+      "isCelebritySlot": true,
+      "usesAuthorizedLikeness": false,
+      "licensingStatus": "OriginalArchetype_PendingOfficialLicense",
+      "biographicalSource": "Publicly documented hometown of Thai Binh (Wikipedia & public Vietnamese press records). Character model is an original stylized pop-star archetype until authorized likeness licensing is secured.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Home city assignment reflects publicly documented hometown (Thai Binh) with a fictional Phase 1 guest stage in Hanoi; does not depict private residence or real-time whereabouts.",
+      "isActive": true,
+      "spawnPosition": { "x": 22.0, "y": 0.45, "z": 5.5 },
+      "spawnYaw": -90.0,
+      "appearance": {
+        "skinColorHex": "#FFE0C8",
+        "hairColorHex": "#E8EEF5",
+        "topColorHex": "#52B2FF",
+        "bottomColorHex": "#1F2430",
+        "accentColorHex": "#FFD166",
+        "headwear": "None",
+        "hasSunglasses": true,
+        "heldProp": "Microphone",
+        "heightScale": 1.03
+      },
+      "dailySchedule": [
+        { "startHour": 8.0, "endHour": 17.0, "activityName": "Soundcheck at Lakeside Music Pavilion", "targetPosition": { "x": 22.0, "y": 0.45, "z": 5.5 } },
+        { "startHour": 17.0, "endHour": 22.0, "activityName": "Evening Fan Meet & Mini-Stage", "targetPosition": { "x": 20.5, "y": 0.45, "z": 5.5 } },
+        { "startHour": 22.0, "endHour": 8.0, "activityName": "Acoustic Songwriting Break", "targetPosition": { "x": 22.0, "y": 0.45, "z": 7.5 } }
+      ],
+      "greetingLines": [
+        "Hey Sky! Welcome to the Lakeside Music Pavilion in FAKEWORLD!",
+        "I grew up inspired by the peaceful fields of Thai Binh, and tonight we are bringing that energy to Hanoi!",
+        "Press [1] to wave or [2] to cheer with me, and let's test the stage vibe together!"
+      ],
+      "cityLoreLines": [
+        "When the Thai Binh Countryside map unlocks in a future expansion, my permanent Hometown Stage will host full multiplayer concerts! Administrators can also move or edit any celebrity NPC via F9 or npcs.json."
+      ],
+      "questIds": [
+        "quest_celebrity_stage_vibe"
+      ]
+    },
+    {
+      "id": "npc_celeb_binhgold_archetype",
+      "displayName": "Gold Beat (Hip-Hop Archetype)",
+      "titleBadge": "Fictional Detention Quest NPC",
+      "archetypeReference": "Binh Gold (Configurable Slot - Original Stylized Archetype Pending Likeness License)",
+      "profession": "Rapper & Quest Character",
+      "personality": "Reflective, sharp-tongued, offering cautionary redemption-themed story quests.",
+      "cityId": "hanoi",
+      "homeCityId": "fictional_detention_quest_zone",
+      "locationLabel": "Fictional Detention-Facility Quest Area (Phase 3 Expansion)",
+      "isCelebritySlot": true,
+      "usesAuthorizedLikeness": false,
+      "licensingStatus": "OriginalArchetype_PendingOfficialLicense",
+      "biographicalSource": "Assigned to a fictional detention-facility quest zone inspired by historical public reporting in Vietnamese news media. Never claims to represent current real-world location or legal status without updated verification.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "FICTIONAL QUEST SETTING ONLY: Based on historical public reporting; does NOT represent current real-world whereabouts or status without fresh verification.",
+      "isActive": false,
+      "spawnPosition": { "x": -22.0, "y": 0.0, "z": 18.0 },
+      "spawnYaw": 135.0,
+      "appearance": {
+        "skinColorHex": "#F2C6A0",
+        "hairColorHex": "#262322",
+        "topColorHex": "#E09F3E",
+        "bottomColorHex": "#2B2D42",
+        "accentColorHex": "#FFD700",
+        "headwear": "Beanie",
+        "hasSunglasses": true,
+        "heldProp": "Microphone",
+        "heightScale": 1.0
+      },
+      "dailySchedule": [
+        { "startHour": 0.0, "endHour": 24.0, "activityName": "Fictional Detention Quest Courtyard", "targetPosition": { "x": -22.0, "y": 0.0, "z": 18.0 } }
+      ],
+      "greetingLines": [
+        "This is a fictional quest zone in FAKEWORLD. Activate or relocate me anytime via the Admin NPC panel (F9)!"
+      ],
+      "cityLoreLines": [
+        "All celebrity-inspired slots in FAKEWORLD are configurable via JSON and ScriptableObjects without rewriting code."
+      ],
+      "questIds": []
+    },
+    {
+      "id": "npc_celeb_denvau_archetype",
+      "displayName": "Poet Drift (Indie Rap Archetype)",
+      "titleBadge": "Coastal Storyteller",
+      "archetypeReference": "Den Vau (Configurable Slot - Original Stylized Archetype Pending Likeness License)",
+      "profession": "Lyricist & Acoustic Storyteller",
+      "personality": "Humble, poetic, nature-loving, shares relaxing travel quests.",
+      "cityId": "quang_ninh",
+      "homeCityId": "quang_ninh",
+      "locationLabel": "Quang Ninh Sunset Acoustic Lounge (Fictional Gameplay Spot)",
+      "isCelebritySlot": true,
+      "usesAuthorizedLikeness": false,
+      "licensingStatus": "OriginalArchetype_PendingOfficialLicense",
+      "biographicalSource": "Assigned to a fictional coastal entertainment venue in Quang Ninh for gameplay variety; does not depict any private residence or real-time whereabouts.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional gameplay location only.",
+      "isActive": false,
+      "spawnPosition": { "x": 16.0, "y": 0.0, "z": 20.0 },
+      "spawnYaw": -140.0,
+      "appearance": {
+        "skinColorHex": "#E9BA94",
+        "hairColorHex": "#1F1D1C",
+        "topColorHex": "#4F772D",
+        "bottomColorHex": "#3D405B",
+        "accentColorHex": "#F2CC8F",
+        "headwear": "Cap",
+        "hasSunglasses": false,
+        "heldProp": "Microphone",
+        "heightScale": 1.01
+      },
+      "dailySchedule": [
+        { "startHour": 0.0, "endHour": 24.0, "activityName": "Writing Coastal Lyrics", "targetPosition": { "x": 16.0, "y": 0.0, "z": 20.0 } }
+      ],
+      "greetingLines": [
+        "Take a deep breath, listen to the breeze, and enjoy your second world."
+      ],
+      "cityLoreLines": [
+        "Assigned to Quang Ninh Coast by default, or test-spawnable in Hanoi via the Admin NPC Manager!"
+      ],
+      "questIds": []
+    },
+    {
+      "id": "npc_celeb_binz_archetype",
+      "displayName": "Pink Poet (Urban Producer Archetype)",
+      "titleBadge": "Downtown Studio Star",
+      "archetypeReference": "Binz (Configurable Slot - Original Stylized Archetype Pending Likeness License)",
+      "profession": "Hip-Hop Artist & Music Producer",
+      "personality": "Smooth, stylish, loves pastel pink neon aesthetics and rooftop beats.",
+      "cityId": "ho_chi_minh_city",
+      "homeCityId": "ho_chi_minh_city",
+      "locationLabel": "HCMC Downtown Rooftop Studio (Fictional Gameplay Spot)",
+      "isCelebritySlot": true,
+      "usesAuthorizedLikeness": false,
+      "licensingStatus": "OriginalArchetype_PendingOfficialLicense",
+      "biographicalSource": "Assigned to a fictional entertainment district studio in Ho Chi Minh City; does not depict any private residence or real-time whereabouts.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional gameplay location only.",
+      "isActive": false,
+      "spawnPosition": { "x": 20.0, "y": 0.0, "z": -16.0 },
+      "spawnYaw": -45.0,
+      "appearance": {
+        "skinColorHex": "#F5CCB0",
+        "hairColorHex": "#FF85B3",
+        "topColorHex": "#F77FBE",
+        "bottomColorHex": "#1E1E24",
+        "accentColorHex": "#FFE66D",
+        "headwear": "None",
+        "hasSunglasses": true,
+        "heldProp": "Microphone",
+        "heightScale": 1.02
+      },
+      "dailySchedule": [
+        { "startHour": 0.0, "endHour": 24.0, "activityName": "Mixing Beats in Fictional Studio", "targetPosition": { "x": 20.0, "y": 0.0, "z": -16.0 } }
+      ],
+      "greetingLines": [
+        "Big city lights and smooth beats - welcome to FAKEWORLD!"
+      ],
+      "cityLoreLines": [
+        "Configured for Ho Chi Minh City's neon downtown district."
+      ],
+      "questIds": []
+    },
+    {
+      "id": "npc_celeb_karik_archetype",
+      "displayName": "Stage Spark (Rap Coach Archetype)",
+      "titleBadge": "Amphitheater Mentor",
+      "archetypeReference": "Karik (Configurable Slot - Original Stylized Archetype Pending Likeness License)",
+      "profession": "Rapper & Stage Mentor",
+      "personality": "Direct, inspiring, passionate about rhythm and live stage performances.",
+      "cityId": "da_nang",
+      "homeCityId": "da_nang",
+      "locationLabel": "Da Nang Riverside Amphitheater (Fictional Gameplay Spot)",
+      "isCelebritySlot": true,
+      "usesAuthorizedLikeness": false,
+      "licensingStatus": "OriginalArchetype_PendingOfficialLicense",
+      "biographicalSource": "Assigned to a fictional seaside amphitheater in Da Nang; does not depict any private residence or real-time whereabouts.",
+      "lastVerifiedDate": "2026-12-07",
+      "locationDisclaimer": "Fictional gameplay location only.",
+      "isActive": false,
+      "spawnPosition": { "x": 18.0, "y": 0.0, "z": -2.0 },
+      "spawnYaw": -90.0,
+      "appearance": {
+        "skinColorHex": "#F1C49F",
+        "hairColorHex": "#22242A",
+        "topColorHex": "#E63946",
+        "bottomColorHex": "#1D3557",
+        "accentColorHex": "#F1FAEE",
+        "headwear": "Cap",
+        "hasSunglasses": true,
+        "heldProp": "Microphone",
+        "heightScale": 1.01
+      },
+      "dailySchedule": [
+        { "startHour": 0.0, "endHour": 24.0, "activityName": "Coaching New Performers", "targetPosition": { "x": 18.0, "y": 0.0, "z": -2.0 } }
+      ],
+      "greetingLines": [
+        "Got rhythm? Come meet me on stage when Da Nang opens up!"
+      ],
+      "cityLoreLines": [
+        "Configured for Da Nang's Dragon Bridge riverside amphitheater."
+      ],
+      "questIds": []
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "cities": [
+    {
+      "id": "hanoi",
+      "displayName": "Hanoi - Old Quarter & Hoan Kiem",
+      "regionLabel": "Northern Vietnam",
+      "sceneName": "HanoiOldQuarter",
+      "isPlayable": true,
+      "releasePhase": 1,
+      "mapPosition": { "x": 0.44, "y": 0.84 },
+      "themeColorHex": "#E8A838",
+      "description": "Colorful Old Quarter tube houses, emerald Hoan Kiem Promenade, Scarlet Arch Bridge, lantern streets, sidewalk cafes, and the Lakeside Music Pavilion.",
+      "landmarks": [
+        "Hoan Kiem Emerald Lake",
+        "Turtle Tower Islet",
+        "Scarlet Arch Bridge",
+        "Old Quarter Lantern Street",
+        "Lakeside Music Pavilion",
+        "Corner Sidewalk Cafe"
+      ],
+      "activities": [
+        "City Sightseeing",
+        "Lantern Collecting",
+        "Celebrity Music Stage Quests",
+        "2-Player Social Hangout"
+      ]
+    },
+    {
+      "id": "thai_binh",
+      "displayName": "Thai Binh - Golden Rice Countryside",
+      "regionLabel": "Red River Delta",
+      "sceneName": "ThaiBinhCountryside",
+      "isPlayable": false,
+      "releasePhase": 6,
+      "mapPosition": { "x": 0.56, "y": 0.77 },
+      "themeColorHex": "#68B95B",
+      "description": "Lush green and golden rice paddies, traditional red-tiled village homes, hometown festival stage, and peaceful bicycle lanes.",
+      "landmarks": [
+        "Golden Rice Fields",
+        "Hometown Music Square",
+        "Village Banyan Gate"
+      ],
+      "activities": [
+        "Bicycle Touring",
+        "Countryside Fishing",
+        "Hometown Music Festival"
+      ]
+    },
+    {
+      "id": "hai_phong",
+      "displayName": "Hai Phong - Red Flamboyant Harbor",
+      "regionLabel": "Northern Coast",
+      "sceneName": "HaiPhongHarbor",
+      "isPlayable": false,
+      "releasePhase": 6,
+      "mapPosition": { "x": 0.64, "y": 0.81 },
+      "themeColorHex": "#E25845",
+      "description": "Lively port waterfront, phoenix-flower boulevards, seaside promenade, and harbor boat tours.",
+      "landmarks": [
+        "Harbor Pier & Lighthouse",
+        "Flamboyant Avenue",
+        "Waterfront Night Market"
+      ],
+      "activities": [
+        "Harbor Fishing",
+        "Scooter Racing",
+        "Night Market Shopping"
+      ]
+    },
+    {
+      "id": "quang_ninh",
+      "displayName": "Quang Ninh - Emerald Bay Coast",
+      "regionLabel": "Northeast Coast",
+      "sceneName": "QuangNinhCoast",
+      "isPlayable": false,
+      "releasePhase": 6,
+      "mapPosition": { "x": 0.72, "y": 0.85 },
+      "themeColorHex": "#2BA6B8",
+      "description": "Limestone bay panoramas, coastal boardwalks, acoustic sunset lounges, and waterfront amusement parks.",
+      "landmarks": [
+        "Emerald Limestone Overlook",
+        "Coastal Ferris Plaza",
+        "Sunset Acoustic Lounge"
+      ],
+      "activities": [
+        "Bay Photography",
+        "Treasure Diving",
+        "Sunset Concerts"
+      ]
+    },
+    {
+      "id": "da_nang",
+      "displayName": "Da Nang - Dragon Bridge & Beaches",
+      "regionLabel": "Central Coast",
+      "sceneName": "DaNangCoast",
+      "isPlayable": false,
+      "releasePhase": 6,
+      "mapPosition": { "x": 0.62, "y": 0.48 },
+      "themeColorHex": "#F27D3B",
+      "description": "Golden sandy beaches, iconic fire-breathing Dragon Bridge waterfront, riverside amphitheater, and surf boardwalk.",
+      "landmarks": [
+        "Dragon Bridge",
+        "My Khe Stylized Beach",
+        "Riverside Amphitheater"
+      ],
+      "activities": [
+        "Beach Obstacle Course",
+        "Night Bridge Show",
+        "Surf & Swim Socials"
+      ]
+    },
+    {
+      "id": "ho_chi_minh_city",
+      "displayName": "Ho Chi Minh City - Neon Downtown",
+      "regionLabel": "Southern Vietnam",
+      "sceneName": "HoChiMinhDowntown",
+      "isPlayable": false,
+      "releasePhase": 6,
+      "mapPosition": { "x": 0.50, "y": 0.16 },
+      "themeColorHex": "#9A5CF2",
+      "description": "Bustling metropolitan avenues, modern shopping malls, neon entertainment squares, rooftop studios, and vibrant street food hubs.",
+      "landmarks": [
+        "Central Walking Boulevard",
+        "Skyline Mall Plaza",
+        "Downtown Rooftop Studio"
+      ],
+      "activities": [
+        "Fashion Shopping",
+        "House Decorating Showrooms",
+        "Street Racing & Events"
+      ]
+    }
+  ]
+}

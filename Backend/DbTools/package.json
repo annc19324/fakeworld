@@ -1,0 +1,12 @@
+{
+  "name": "fakeworld-db-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Applies FAKEWORLD PostgreSQL schema and seeds cities, NPCs, and quests from Unity JSON configs.",
+  "scripts": {
+    "migrate": "node migrate_and_seed.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

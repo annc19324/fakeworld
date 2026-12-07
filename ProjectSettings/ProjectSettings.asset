@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 46414b45574f524c4430303030303031
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 3
+  allowedAutoRotateToPortrait: 0
+  allowedAutoRotateToPortraitUpsideDown: 0
+  allowedAutoRotateToLandscapeRight: 1
+  allowedAutoRotateToLandscapeLeft: 1
+  useOSAutorotation: 1
+  companyName: FakeWorldStudios
+  productName: FAKEWORLD
+  bundleVersion: 0.1.0
+  applicationIdentifier:
+    Android: com.fakeworldstudios.fakeworld
+    Standalone: com.fakeworldstudios.fakeworld
+  activeInputHandler: 2
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  runInBackground: 1
+  colorSpace: 1
+  scriptingBackend:
+    Android: 1
+    Standalone: 0
+  androidTargetArchitectures: 2
+  AndroidMinSdkVersion: 24
+  AndroidTargetSdkVersion: 0
