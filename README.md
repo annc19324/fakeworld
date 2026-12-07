@@ -194,10 +194,15 @@ FAKEWORLD uses a **server-authoritative backend** (`Backend/FakeWorld.Api/` — 
    npm --prefix Backend/DbTools install
    node Backend/DbTools/migrate_and_seed.js
    ```
-3. Run the ASP.NET Core 8 Web API (requires .NET 8 SDK):
-   ```powershell
-   dotnet run --project Backend/FakeWorld.Api
-   ```
+3. Run the Backend API (choose either option — both serve identical endpoints on `http://localhost:5080`):
+   - **Instant Node.js Dev API (works immediately without installing .NET SDK):**
+     ```powershell
+     node Backend/DbTools/dev_api_server.js
+     ```
+   - **ASP.NET Core 8 Web API (requires .NET 8 SDK — install via `winget install Microsoft.DotNet.SDK.8`):**
+     ```powershell
+     dotnet run --project Backend/FakeWorld.Api
+     ```
    - Health & DB check: `GET http://localhost:5080/health`
    - Config endpoints: `GET /api/v1/config/cities`, `GET /api/v1/config/npcs`, `GET /api/v1/config/quests`
    - Live Admin NPC sync: `PUT /api/v1/admin/npcs/{npcId}`
